@@ -1,6 +1,6 @@
 **Requirements:** Webserver with php and pdo extension, RDM database.
 
-Easiest way to install the tools is to "git clone https://github.com/PickleRickVE/RealDeviceMap-tools" on your webserver. In config directory copy config.env.php to config.php and fill-in your credentials for RDM database. An own tileserver is optional. If you want to protect your tools with a login, copy .htaccess.example to .htaccess and change the path for the .passwd file. It has to be the absolute path. Initial username/password is admin/admin. New users can be added via 'htpasswd -c /var/www/html/config/.htpasswd "username"' or via a htpasswd generator and manually editing the .htpasswd
+Easiest way to install the tools is to "git clone https://github.com/PickleRickVE/RealDeviceMap-tools" on your webserver. In config directory copy config.env.php to config.php and fill-in your credentials for RDM database. Settings for manualdb and an own tileserver are optional. If you want to protect your tools with a login, copy .htaccess.example to .htaccess and change the path for the .passwd file. It has to be the absolute path. Initial username/password is admin/admin. New users can be added via 'htpasswd -c /var/www/html/config/.htpasswd "username"' or via a htpasswd generator and manually editing the .htpasswd
 
 ## Docker: 
 If you have difficulties connecting to your database, safest way is to use docker.
